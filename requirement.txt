@@ -1,0 +1,6 @@
+  python == 3.13
+  torchvision == 2.12
+  numpy == 2.14
+  matplotlib == 2.16
+  tqdm == 2.15
+  
